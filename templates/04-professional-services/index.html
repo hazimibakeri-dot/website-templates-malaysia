@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ms-MY">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kemas Jaya Services — Pembersihan Rumah, Cuci Aircond &amp; Penyelenggaraan</title>
+  <meta name="description" content="Perkhidmatan pembersihan dan penyelenggaraan di Kuala Lumpur dan Selangor. Lihat contoh harga dan minta sebut harga melalui WhatsApp.">
+  <meta name="theme-color" content="#0f5f58">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Kemas Jaya Services — Pembersihan Rumah, Cuci Aircond &amp; Penyelenggaraan">
+  <meta property="og:description" content="Perkhidmatan pembersihan dan penyelenggaraan di Kuala Lumpur dan Selangor.">
+  <meta property="og:image" content="images/hero-cleaning.svg">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/wtm-base.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="config.js" defer></script>
+  <script src="js/wtm-core.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-t="text.skip">Langkau ke kandungan</a>
+  <p class="strip" data-t="text.strip"></p>
+
+  <header class="header">
+    <div class="box header__inner">
+      <a class="logo" href="#main"><span class="logo__dot" aria-hidden="true"></span><span data-t="business.logoText"></span></a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-controls="site-nav" aria-expanded="false">
+        <span class="nav-toggle__icon" aria-hidden="true"></span><span data-nav-label>Buka menu</span>
+      </button>
+      <nav class="nav" id="site-nav" aria-label="Utama / Main">
+        <ul role="list">
+          <li><a href="#services" data-t="text.nav.services"></a></li>
+          <li><a href="#pricing" data-t="text.nav.pricing"></a></li>
+          <li><a href="#areas" data-t="text.nav.areas"></a></li>
+          <li><a href="#faq" data-t="text.nav.faq"></a></li>
+        </ul>
+        <div class="lang" role="group" aria-label="Bahasa / Language">
+          <button type="button" data-lang-btn="ms" aria-pressed="true" lang="ms">BM</button>
+          <button type="button" data-lang-btn="en" aria-pressed="false" lang="en">EN</button>
+        </div>
+        <a class="btn btn--yellow nav__quote" href="#quote" data-t="text.nav.quote"></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="box hero__grid">
+        <div>
+          <h1 id="hero-title" data-t="text.hero.title"></h1>
+          <p class="hero__lead" data-t="text.hero.lead"></p>
+          <ul class="checks" role="list" data-list="text.hero.checks">
+            <template><li data-t="_value"></li></template>
+          </ul>
+          <div class="hero__actions">
+            <a class="btn btn--yellow" href="#quote" data-t="text.hero.cta"></a>
+            <a class="btn btn--outline" href="#pricing" data-t="text.hero.cta2"></a>
+          </div>
+        </div>
+        <img src="images/hero-cleaning.svg" width="1200" height="800" alt="" data-attr="alt:text.hero.imageAlt">
+      </div>
+    </section>
+
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="box">
+        <p class="kicker" data-t="text.services.kicker"></p>
+        <h2 id="services-title" data-t="text.services.title"></h2>
+        <div class="services" data-list="services">
+          <template>
+            <article class="svc">
+              <span class="svc__num" aria-hidden="true" data-t="_index"></span>
+              <div>
+                <h3 data-t="name"></h3>
+                <p data-t="desc"></p>
+                <ul class="svc__tasks" data-list="tasks"><template><li data-t="_value"></li></template></ul>
+              </div>
+            </article>
+          </template>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--pale" id="pricing" aria-labelledby="pricing-title">
+      <div class="box">
+        <p class="kicker" data-t="text.pricing.kicker"></p>
+        <h2 id="pricing-title" data-t="text.pricing.title"></h2>
+        <div class="table-scroll">
+          <table class="price-table">
+            <caption class="visually-hidden" data-t="text.pricing.title"></caption>
+            <thead><tr><th scope="col" data-t="text.pricing.service"></th><th scope="col" data-t="text.pricing.unit"></th><th scope="col" data-t="text.pricing.price"></th></tr></thead>
+            <tbody data-list="pricing">
+              <template><tr><th scope="row" data-t="service"></th><td data-t="unit"></td><td class="price" data-t="price" data-format="rm"></td></tr></template>
+            </tbody>
+          </table>
+        </div>
+        <p class="note" data-t="text.pricing.note"></p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="process-title">
+      <div class="box">
+        <p class="kicker" data-t="text.process.kicker"></p>
+        <h2 id="process-title" data-t="text.process.title"></h2>
+        <ol class="steps" role="list" data-list="process">
+          <template>
+            <li class="step">
+              <span class="step__num" aria-hidden="true" data-t="_index"></span>
+              <h3 data-t="title"></h3>
+              <p data-t="desc"></p>
+            </li>
+          </template>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section--teal" id="areas" aria-labelledby="areas-title">
+      <div class="box areas__grid">
+        <div>
+          <p class="kicker kicker--light" data-t="text.areas.kicker"></p>
+          <h2 id="areas-title" data-t="text.areas.title"></h2>
+          <p data-t="text.areas.note"></p>
+        </div>
+        <div class="areas" data-list="areas">
+          <template>
+            <div class="area">
+              <h3 data-t="state"></h3>
+              <ul class="chips" role="list" data-list="towns"><template><li data-t="_value"></li></template></ul>
+            </div>
+          </template>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="box faq__grid">
+        <div>
+          <p class="kicker" data-t="text.faq.kicker"></p>
+          <h2 id="faq-title" data-t="text.faq.title"></h2>
+        </div>
+        <div class="faq" data-list="faq">
+          <template>
+            <details>
+              <summary data-t="q"></summary>
+              <p data-t="a"></p>
+            </details>
+          </template>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--pale" id="quote" aria-labelledby="quote-title">
+      <div class="box quote__grid">
+        <div>
+          <p class="kicker" data-t="text.quote.kicker"></p>
+          <h2 id="quote-title" data-t="text.quote.title"></h2>
+          <p data-t="text.quote.lead"></p>
+          <div class="contact-card">
+            <p><a data-tel href="#" data-t="business.phone"></a></p>
+            <p><a data-mail href="#" data-t="business.email"></a></p>
+            <h3 data-t="text.quote.hours"></h3>
+            <ul class="hours" role="list" data-list="hours">
+              <template><li><span data-t="days"></span> <strong data-t="open" data-format="hours"></strong></li></template>
+            </ul>
+          </div>
+        </div>
+        <form class="form" data-wa-form="quoteMessage" novalidate>
+          <div class="grid2">
+            <div class="field" data-field>
+              <label for="q-service" data-t="text.quote.service"></label>
+              <select id="q-service" name="service" data-list="services" required>
+                <template><option data-attr="value:id" data-t="name"></option></template>
+              </select>
+            </div>
+            <div class="field" data-field>
+              <label for="q-area" data-t="text.quote.area"></label>
+              <select id="q-area" name="area" data-list="areas" required>
+                <template><option data-attr="value:state.en" data-t="state"></option></template>
+              </select>
+            </div>
+          </div>
+          <div class="field" data-field>
+            <label for="q-details" data-t="text.quote.details"></label>
+            <input id="q-details" name="details" type="text" required data-attr="placeholder:text.quote.detailsHint">
+          </div>
+          <div class="field" data-field>
+            <label for="q-date" data-t="text.quote.date"></label>
+            <input id="q-date" name="date" type="date" data-not-past>
+          </div>
+          <div class="grid2">
+            <div class="field" data-field>
+              <label for="q-name" data-t="text.quote.name"></label>
+              <input id="q-name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field" data-field>
+              <label for="q-phone" data-t="text.quote.phone"></label>
+              <input id="q-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="012-345 6789" required>
+            </div>
+          </div>
+          <button class="btn btn--teal" type="submit" data-t="text.quote.submit"></button>
+          <p class="form-status" role="alert" hidden></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="box footer__inner">
+      <p class="logo logo--footer"><span class="logo__dot" aria-hidden="true"></span><span data-t="business.logoText"></span></p>
+      <p data-t="business.tagline"></p>
+      <ul class="social" role="list">
+        <li><a data-wa href="#">WhatsApp</a></li>
+        <li><a data-social="facebook" href="#">Facebook</a></li>
+        <li><a data-social="instagram" href="#">Instagram</a></li>
+        <li><a data-social="tiktok" href="#">TikTok</a></li>
+      </ul>
+      <p class="small">© <span data-year></span> <span data-t="business.name"></span>. <span data-t="text.footer.rights"></span> <span data-t="text.footer.demo"></span></p>
+    </div>
+  </footer>
+
+  <a class="float-wa" href="#" data-wa aria-label="WhatsApp">
+    <svg aria-hidden="true" viewBox="0 0 24 24" width="28" height="28"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.4-5.9c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8.9c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 5 5 0 0 0 1 2.6 11.3 11.3 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1l-.6-.3Z"/></svg>
+  </a>
+
+  <noscript><p class="noscript">Sila aktifkan JavaScript untuk memaparkan kandungan laman ini. / Please enable JavaScript to display this page's content.</p></noscript>
+</body>
+</html>

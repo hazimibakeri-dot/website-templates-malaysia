@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ms-MY">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Binaan Kukuh Renovation — Kontraktor Ubah Suai Rumah di Selangor</title>
+  <meta name="description" content="Ubah suai dapur, bilik air, sambungan rumah dan baik pulih premis. Lihat contoh projek dan minta sebut harga melalui WhatsApp.">
+  <meta name="theme-color" content="#1c1c1c">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Binaan Kukuh Renovation — Kontraktor Ubah Suai Rumah di Selangor">
+  <meta property="og:description" content="Ubah suai dapur, bilik air, sambungan rumah dan baik pulih premis.">
+  <meta property="og:image" content="images/hero-rumah.svg">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/wtm-base.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="config.js" defer></script>
+  <script src="js/wtm-core.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-t="text.skip">Langkau ke kandungan</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="#main"><span class="logo__mark" aria-hidden="true"></span><span data-t="business.logoText"></span></a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-controls="site-nav" aria-expanded="false"><span class="nav-toggle__lines" aria-hidden="true"></span><span class="visually-hidden" data-nav-label>Buka menu</span></button>
+      <nav class="nav" id="site-nav" aria-label="Utama / Main">
+        <ul role="list">
+          <li><a href="#services" data-t="text.nav.services"></a></li>
+          <li><a href="#projects" data-t="text.nav.projects"></a></li>
+          <li><a href="#process" data-t="text.nav.process"></a></li>
+          <li><a href="#coverage" data-t="text.nav.coverage"></a></li>
+          <li><a class="nav__cta" href="#quote" data-t="text.nav.quote"></a></li>
+        </ul>
+        <div class="lang" role="group" aria-label="Bahasa / Language">
+          <button type="button" data-lang-btn="ms" aria-pressed="true" lang="ms">BM</button>
+          <button type="button" data-lang-btn="en" aria-pressed="false" lang="en">EN</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="tag" data-t="text.hero.label"></p>
+          <h1 id="hero-title" data-t="text.hero.title"></h1>
+          <p class="hero__lead" data-t="text.hero.lead"></p>
+          <div class="hero__actions">
+            <a class="btn btn--orange" href="#quote" data-t="text.hero.cta"></a>
+            <a class="btn btn--line" href="#projects" data-t="text.hero.cta2"></a>
+          </div>
+        </div>
+        <figure class="hero__figure">
+          <img src="images/hero-rumah.svg" width="1200" height="800" alt="" data-attr="alt:text.hero.imageAlt">
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <header class="head"><p class="tag tag--dark" data-t="text.services.label"></p><h2 id="services-title" data-t="text.services.title"></h2></header>
+        <ol class="svc-list" role="list" data-list="services">
+          <template>
+            <li class="svc">
+              <span class="svc__n" aria-hidden="true" data-t="_index"></span>
+              <h3 data-t="name"></h3>
+              <p data-t="desc"></p>
+            </li>
+          </template>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section--concrete" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="head"><p class="tag tag--dark" data-t="text.projects.label"></p><h2 id="projects-title" data-t="text.projects.title"></h2><p class="muted" data-t="text.projects.note"></p></header>
+        <div class="cases" data-list="projects">
+          <template>
+            <article class="case">
+              <div class="case__media">
+                <img data-attr="src:image;alt:alt" src="data:," alt="" width="1200" height="800" loading="lazy">
+                <span class="case__type" data-t="type"></span>
+              </div>
+              <div class="case__body">
+                <h3 data-t="title"></h3>
+                <p data-t="scope"></p>
+                <dl class="case__meta">
+                  <div><dt data-t="$.text.projects.location"></dt><dd data-t="location"></dd></div>
+                  <div><dt data-t="$.text.projects.duration"></dt><dd data-t="duration"></dd></div>
+                </dl>
+              </div>
+            </article>
+          </template>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark" id="process" aria-labelledby="process-title">
+      <div class="container process__grid">
+        <header class="head"><p class="tag" data-t="text.process.label"></p><h2 id="process-title" data-t="text.process.title"></h2></header>
+        <ol class="timeline" role="list" data-list="process">
+          <template>
+            <li class="timeline__item">
+              <span class="timeline__n" aria-hidden="true" data-t="_index"></span>
+              <div><h3 data-t="title"></h3><p data-t="desc"></p></div>
+            </li>
+          </template>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="coverage" aria-labelledby="coverage-title">
+      <div class="container coverage__grid">
+        <header class="head"><p class="tag tag--dark" data-t="text.coverage.label"></p><h2 id="coverage-title" data-t="text.coverage.title"></h2><p class="muted" data-t="text.coverage.note"></p></header>
+        <dl class="coverage" data-list="coverage">
+          <template><div class="coverage__row"><dt data-t="region"></dt><dd data-t="places"></dd></div></template>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section section--concrete" id="quote" aria-labelledby="quote-title">
+      <div class="container quote__grid">
+        <div>
+          <header class="head"><p class="tag tag--dark" data-t="text.quote.label"></p><h2 id="quote-title" data-t="text.quote.title"></h2></header>
+          <p data-t="text.quote.lead"></p>
+          <div class="office">
+            <h3 data-t="text.quote.contact"></h3>
+            <address data-t="business.address"></address>
+            <p><a data-tel href="#" data-t="business.phone"></a></p>
+            <p><a data-mail href="#" data-t="business.email"></a></p>
+            <h3 data-t="text.quote.hours"></h3>
+            <ul class="hours" role="list" data-list="hours"><template><li><span data-t="days"></span><span data-t="open" data-format="hours"></span></li></template></ul>
+          </div>
+        </div>
+        <form class="form" data-wa-form="quoteMessage" novalidate>
+          <div class="cols">
+            <div class="field" data-field>
+              <label for="k-work" data-t="text.quote.work"></label>
+              <select id="k-work" name="work" data-list="workTypes"><template><option data-t="_value"></option></template></select>
+            </div>
+            <div class="field" data-field>
+              <label for="k-property" data-t="text.quote.property"></label>
+              <select id="k-property" name="property" data-list="propertyTypes"><template><option data-t="_value"></option></template></select>
+            </div>
+          </div>
+          <div class="field" data-field>
+            <label for="k-location" data-t="text.quote.location"></label>
+            <input id="k-location" name="location" type="text" autocomplete="address-level2" required>
+          </div>
+          <div class="cols">
+            <div class="field" data-field>
+              <label for="k-budget" data-t="text.quote.budget"></label>
+              <select id="k-budget" name="budget" data-list="budgets"><template><option data-t="_value"></option></template></select>
+            </div>
+            <div class="field" data-field>
+              <label for="k-start" data-t="text.quote.start"></label>
+              <select id="k-start" name="start" data-list="startOptions"><template><option data-t="_value"></option></template></select>
+            </div>
+          </div>
+          <div class="field" data-field>
+            <label for="k-details" data-t="text.quote.details"></label>
+            <textarea id="k-details" name="details" rows="4" required data-attr="placeholder:text.quote.detailsHint"></textarea>
+          </div>
+          <div class="cols">
+            <div class="field" data-field>
+              <label for="k-name" data-t="text.quote.name"></label>
+              <input id="k-name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field" data-field>
+              <label for="k-phone" data-t="text.quote.phone"></label>
+              <input id="k-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="012-345 6789" required>
+            </div>
+          </div>
+          <button class="btn btn--orange" type="submit" data-t="text.quote.submit"></button>
+          <p class="form-status" role="alert" hidden></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="logo logo--footer"><span class="logo__mark" aria-hidden="true"></span><span data-t="business.logoText"></span></p>
+      <p data-t="business.tagline"></p>
+      <ul class="social" role="list">
+        <li><a data-wa href="#">WhatsApp</a></li>
+        <li><a data-social="facebook" href="#">Facebook</a></li>
+        <li><a data-social="instagram" href="#">Instagram</a></li>
+        <li><a data-social="youtube" href="#">YouTube</a></li>
+      </ul>
+      <p class="small">© <span data-year></span> <span data-t="business.name"></span>. <span data-t="text.footer.rights"></span> <span data-t="text.footer.demo"></span></p>
+    </div>
+  </footer>
+
+  <noscript><p class="noscript">Sila aktifkan JavaScript untuk memaparkan kandungan laman ini. / Please enable JavaScript to display this page's content.</p></noscript>
+</body>
+</html>

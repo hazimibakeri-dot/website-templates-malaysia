@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ms-MY">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dapur Nenek Bakes — Kek Lapis &amp; Biskut Buatan Rumah, Kuching</title>
+  <meta name="description" content="Kek lapis, biskut dan kuih buatan rumah. Lihat harga, cara pesanan, penghantaran di Kuching dan pesan melalui WhatsApp.">
+  <meta name="theme-color" content="#1f6f6b">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Dapur Nenek Bakes — Kek Lapis &amp; Biskut Buatan Rumah, Kuching">
+  <meta property="og:description" content="Kek lapis, biskut dan kuih buatan rumah.">
+  <meta property="og:image" content="images/kek-lapis.svg">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/wtm-base.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="config.js" defer></script>
+  <script src="js/wtm-core.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-t="text.skip">Langkau ke kandungan</a>
+
+  <header class="header">
+    <div class="page header__inner">
+      <a class="logo" href="#main"><span class="logo__icon" aria-hidden="true"></span><span data-t="business.name"></span></a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-controls="site-nav" aria-expanded="false"><span data-nav-label>Buka menu</span></button>
+      <nav class="nav" id="site-nav" aria-label="Utama / Main">
+        <ul role="list">
+          <li><a href="#products" data-t="text.nav.products"></a></li>
+          <li><a href="#how" data-t="text.nav.how"></a></li>
+          <li><a href="#delivery" data-t="text.nav.delivery"></a></li>
+          <li><a href="#faq" data-t="text.nav.faq"></a></li>
+        </ul>
+        <div class="lang" role="group" aria-label="Bahasa / Language">
+          <button type="button" data-lang-btn="ms" aria-pressed="true" lang="ms">BM</button>
+          <button type="button" data-lang-btn="en" aria-pressed="false" lang="en">EN</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <p class="closed" data-if="!ordersOpen" role="status" data-t="text.closed"></p>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="page hero__inner">
+        <p class="hero__hello" data-t="text.hero.hello"></p>
+        <h1 id="hero-title" data-t="text.hero.title"></h1>
+        <p class="hero__lead" data-t="text.hero.lead"></p>
+        <div class="hero__actions">
+          <a class="btn btn--coral" href="#" data-wa data-t="text.hero.cta"></a>
+          <a class="btn btn--plain" href="#products" data-t="text.hero.cta2"></a>
+        </div>
+        <img class="hero__img" src="images/kek-lapis.svg" width="1200" height="800" alt="" data-attr="alt:text.hero.imageAlt">
+      </div>
+    </section>
+
+    <section class="section" id="products" aria-labelledby="products-title">
+      <div class="page">
+        <h2 id="products-title" data-t="text.products.title"></h2>
+        <ul class="products" role="list" id="product-list" data-list="products">
+          <template>
+            <li class="product">
+              <div class="product__img">
+                <img data-attr="src:image;alt:alt" src="data:," alt="" width="1200" height="800" loading="lazy">
+                <span class="product__badge" data-if="badge" data-t="badge"></span>
+              </div>
+              <div class="product__body">
+                <h3 data-t="name"></h3>
+                <p data-t="desc"></p>
+                <div class="product__foot">
+                  <p class="product__price"><strong data-t="price" data-format="rm"></strong> <span data-t="unit"></span></p>
+                  <a class="btn btn--small" href="#" data-wa="productMessage" data-attr="data-wa-item:name" data-t="$.text.products.order"></a>
+                </div>
+              </div>
+            </li>
+          </template>
+        </ul>
+        <p class="empty" data-empty-for="product-list" hidden data-t="text.products.empty"></p>
+        <p class="note" data-t="text.products.note"></p>
+      </div>
+    </section>
+
+    <section class="section section--mint" id="how" aria-labelledby="how-title">
+      <div class="page">
+        <h2 id="how-title" data-t="text.how.title"></h2>
+        <ol class="steps" role="list" data-list="steps">
+          <template><li class="step"><span class="step__n" aria-hidden="true" data-t="_index"></span><h3 data-t="title"></h3><p data-t="desc"></p></li></template>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="delivery" aria-labelledby="delivery-title">
+      <div class="page">
+        <h2 id="delivery-title" data-t="text.delivery.title"></h2>
+        <div class="delivery" data-list="delivery">
+          <template>
+            <article class="option">
+              <h3 data-t="title"></h3>
+              <p data-t="detail"></p>
+              <p class="option__fee"><span data-t="$.text.delivery.fee"></span>: <strong data-if="fee" data-t="fee" data-format="rm"></strong><strong data-if="!fee" data-t="$.text.delivery.free"></strong></p>
+            </article>
+          </template>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--cream" id="faq" aria-labelledby="faq-title">
+      <div class="page faq">
+        <h2 id="faq-title" data-t="text.faq.title"></h2>
+        <div data-list="faq"><template><details><summary data-t="q"></summary><p data-t="a"></p></details></template></div>
+      </div>
+    </section>
+
+    <section class="cta" aria-labelledby="cta-title">
+      <div class="page cta__inner">
+        <div>
+          <h2 id="cta-title" data-t="text.cta.title"></h2>
+          <p data-t="text.cta.body"></p>
+        </div>
+        <a class="btn btn--coral" href="#" data-wa data-t="text.cta.button"></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="page footer__inner">
+      <div>
+        <p class="footer__name" data-t="business.name"></p>
+        <p data-t="business.owner"></p>
+        <p data-t="business.area"></p>
+        <p><a data-tel href="#" data-t="business.phone"></a></p>
+      </div>
+      <div>
+        <h2 class="footer__title" data-t="text.follow"></h2>
+        <ul class="social" role="list">
+          <li><a data-social="instagram" href="#">Instagram</a></li>
+          <li><a data-social="tiktok" href="#">TikTok</a></li>
+          <li><a data-social="facebook" href="#">Facebook</a></li>
+          <li><a data-social="shopee" href="#">Shopee</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="page footer__base">© <span data-year></span> <span data-t="business.name"></span>. <span data-t="text.footer.rights"></span> <span data-t="text.footer.demo"></span></p>
+  </footer>
+
+  <noscript><p class="noscript">Sila aktifkan JavaScript untuk memaparkan kandungan laman ini. / Please enable JavaScript to display this page's content.</p></noscript>
+</body>
+</html>

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ms-MY">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aisyah Karim — Pereka UI/UX &amp; Pembangun Web Bebas (Portfolio Demo)</title>
+  <meta name="description" content="Portfolio pereka UI/UX dan pembangun web bebas di Johor Bahru: projek terpilih, perkhidmatan dan pengalaman kerja.">
+  <meta name="theme-color" content="#16161a">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Aisyah Karim — Pereka UI/UX &amp; Pembangun Web Bebas (Portfolio Demo)">
+  <meta property="og:description" content="Portfolio pereka UI/UX dan pembangun web bebas di Johor Bahru.">
+  <meta property="og:image" content="images/projek-1.svg">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/wtm-base.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="config.js" defer></script>
+  <script src="js/wtm-core.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-t="text.skip">Langkau ke kandungan</a>
+
+  <div class="layout">
+    <header class="side">
+      <div class="side__top">
+        <a class="side__name" href="#main" data-t="business.name"></a>
+        <button class="nav-toggle" type="button" data-nav-toggle aria-controls="site-nav" aria-expanded="false"><span data-nav-label>Buka menu</span></button>
+      </div>
+      <div class="side__panel" id="site-nav">
+        <p class="side__role" data-t="business.role"></p>
+        <nav aria-label="Utama / Main">
+          <ol class="side__nav" role="list">
+            <li><a href="#work"><span aria-hidden="true">01</span> <span data-t="text.nav.work"></span></a></li>
+            <li><a href="#skills"><span aria-hidden="true">02</span> <span data-t="text.nav.skills"></span></a></li>
+            <li><a href="#services"><span aria-hidden="true">03</span> <span data-t="text.nav.services"></span></a></li>
+            <li><a href="#experience"><span aria-hidden="true">04</span> <span data-t="text.nav.experience"></span></a></li>
+            <li><a href="#contact"><span aria-hidden="true">05</span> <span data-t="text.nav.contact"></span></a></li>
+          </ol>
+        </nav>
+        <div class="lang" role="group" aria-label="Bahasa / Language">
+          <button type="button" data-lang-btn="ms" aria-pressed="true" lang="ms">BM</button>
+          <span aria-hidden="true">/</span>
+          <button type="button" data-lang-btn="en" aria-pressed="false" lang="en">EN</button>
+        </div>
+        <p class="side__status"><span class="dot" aria-hidden="true"></span><span data-t="business.availability"></span></p>
+      </div>
+    </header>
+
+    <main id="main" class="content">
+      <section class="intro" aria-labelledby="intro-title">
+        <div class="intro__text">
+          <p class="mono"><span data-t="text.intro.hello"></span> <span data-t="business.name"></span> —</p>
+          <h1 id="intro-title" data-t="text.intro.statement"></h1>
+          <p class="mono muted" data-t="business.location"></p>
+          <div class="intro__actions">
+            <a class="btn" href="#contact" data-t="text.intro.cta"></a>
+            <a class="link" href="#work" data-t="text.intro.cta2"></a>
+          </div>
+        </div>
+        <img class="intro__portrait" data-attr="src:business.portrait;alt:text.intro.portraitAlt" src="images/potret.svg" alt="" width="800" height="1000">
+      </section>
+
+      <section class="block" id="work" aria-labelledby="work-title">
+        <h2 class="label" id="work-title"><span aria-hidden="true">01</span> <span data-t="text.work.label"></span></h2>
+        <p class="mono muted small" data-t="text.work.note"></p>
+        <div class="projects" data-list="projects">
+          <template>
+            <article class="project">
+              <img data-attr="src:image;alt:alt" src="data:," alt="" width="1200" height="800" loading="lazy">
+              <div class="project__info">
+                <p class="mono muted" data-t="year"></p>
+                <h3 data-t="title"></h3>
+                <p data-t="summary"></p>
+                <dl class="project__meta">
+                  <div><dt class="mono" data-t="$.text.work.role"></dt><dd data-t="role"></dd></div>
+                  <div><dt class="mono" data-t="$.text.work.tools"></dt><dd data-t="tools"></dd></div>
+                </dl>
+              </div>
+            </article>
+          </template>
+        </div>
+      </section>
+
+      <section class="block" id="skills" aria-labelledby="skills-title">
+        <h2 class="label" id="skills-title"><span aria-hidden="true">02</span> <span data-t="text.skills.label"></span></h2>
+        <div class="skills" data-list="skills">
+          <template>
+            <div class="skill">
+              <h3 class="mono" data-t="group"></h3>
+              <ul class="tags" role="list" data-list="items"><template><li data-t="_value"></li></template></ul>
+            </div>
+          </template>
+        </div>
+      </section>
+
+      <section class="block" id="services" aria-labelledby="services-title">
+        <h2 class="label" id="services-title"><span aria-hidden="true">03</span> <span data-t="text.services.label"></span></h2>
+        <ul class="services" role="list" data-list="services">
+          <template>
+            <li class="service">
+              <h3 data-t="name"></h3>
+              <p data-t="desc"></p>
+              <p class="service__price mono"><span data-t="$.text.services.from"></span> <strong data-t="price" data-format="rm"></strong></p>
+            </li>
+          </template>
+        </ul>
+      </section>
+
+      <section class="block" id="experience" aria-labelledby="experience-title">
+        <h2 class="label" id="experience-title"><span aria-hidden="true">04</span> <span data-t="text.experience.label"></span></h2>
+        <ol class="timeline" role="list" data-list="experience">
+          <template>
+            <li class="job">
+              <p class="job__period mono" data-t="period"></p>
+              <div>
+                <h3 data-t="role"></h3>
+                <p class="muted" data-t="org"></p>
+                <p data-t="desc"></p>
+              </div>
+            </li>
+          </template>
+        </ol>
+      </section>
+
+      <section class="block contact" id="contact" aria-labelledby="contact-title">
+        <h2 class="label"><span aria-hidden="true">05</span> <span data-t="text.contact.label"></span></h2>
+        <div class="contact__grid">
+          <div>
+            <p class="contact__title" id="contact-title" data-t="text.contact.title"></p>
+            <p data-t="text.contact.lead"></p>
+            <p><a class="contact__wa" data-wa href="#" data-t="text.contact.whatsapp"></a></p>
+            <p class="mono small"><span data-t="text.contact.or"></span> <a data-mail href="#" data-t="business.email"></a></p>
+            <h3 class="mono small contact__else" data-t="text.contact.elsewhere"></h3>
+            <ul class="social" role="list">
+              <li><a data-social="linkedin" href="#">LinkedIn</a></li>
+              <li><a data-social="github" href="#">GitHub</a></li>
+              <li><a data-social="behance" href="#">Behance</a></li>
+              <li><a data-social="instagram" href="#">Instagram</a></li>
+            </ul>
+          </div>
+          <form class="form" data-wa-form="contactMessage" novalidate>
+            <div class="field" data-field>
+              <label for="c-name" data-t="text.contact.name"></label>
+              <input id="c-name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field" data-field>
+              <label for="c-email" data-t="text.contact.email"></label>
+              <input id="c-email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div class="field" data-field>
+              <label for="c-type" data-t="text.contact.type"></label>
+              <select id="c-type" name="type" data-list="projectTypes">
+                <template><option data-t="_value"></option></template>
+              </select>
+            </div>
+            <div class="field" data-field>
+              <label for="c-budget" data-t="text.contact.budget"></label>
+              <select id="c-budget" name="budget" data-list="budgets">
+                <template><option data-t="_value"></option></template>
+              </select>
+            </div>
+            <div class="field" data-field>
+              <label for="c-message" data-t="text.contact.message"></label>
+              <textarea id="c-message" name="message" rows="5" required></textarea>
+            </div>
+            <button class="btn" type="submit" data-t="text.contact.submit"></button>
+            <p class="form-status" role="alert" hidden></p>
+          </form>
+        </div>
+      </section>
+
+      <footer class="footer mono small">
+        <p>© <span data-year></span> <span data-t="business.name"></span></p>
+        <p data-t="text.footer.demo"></p>
+      </footer>
+    </main>
+  </div>
+
+  <noscript><p class="noscript">Sila aktifkan JavaScript untuk memaparkan kandungan laman ini. / Please enable JavaScript to display this page's content.</p></noscript>
+</body>
+</html>

@@ -1,0 +1,24 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local test output (the published report lives in docs/test-report.md)
+tests/output/
+*.log
+
+# Secrets — never commit these
+.env
+.env.*
+*.pem
+*.key

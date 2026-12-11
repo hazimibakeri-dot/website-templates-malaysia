@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ms-MY">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Homestay Teratak Damai, Kuala Terengganu — 3 Bilik, Muat 10 Orang</title>
+  <meta name="description" content="Homestay keluarga dengan 3 bilik, dapur lengkap dan laman luas. Semak kadar semalam dan buat pertanyaan tempahan melalui WhatsApp.">
+  <meta name="theme-color" content="#2f5d50">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Homestay Teratak Damai, Kuala Terengganu — 3 Bilik, Muat 10 Orang">
+  <meta property="og:description" content="Homestay keluarga dengan 3 bilik, dapur lengkap dan laman luas.">
+  <meta property="og:image" content="images/hero-rumah.svg">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/wtm-base.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="config.js" defer></script>
+  <script src="js/wtm-core.js" defer></script>
+  <script src="js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-t="text.skip">Langkau ke kandungan</a>
+
+  <header class="header">
+    <div class="shell header__inner">
+      <a class="logo" href="#main">
+        <svg aria-hidden="true" viewBox="0 0 32 32" width="30" height="30"><path d="M3 15 16 5l13 10" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 14v12h18V14M13 26v-7h6v7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/></svg>
+        <span data-t="business.logoText"></span>
+      </a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-controls="site-nav" aria-expanded="false">
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <span class="visually-hidden" data-nav-label>Buka menu</span>
+      </button>
+      <nav class="nav" id="site-nav" aria-label="Utama / Main">
+        <ul role="list">
+          <li><a href="#rooms" data-t="text.nav.rooms"></a></li>
+          <li><a href="#facilities" data-t="text.nav.facilities"></a></li>
+          <li><a href="#gallery" data-t="text.nav.gallery"></a></li>
+          <li><a href="#rates" data-t="text.nav.rates"></a></li>
+          <li><a class="nav__book" href="#book" data-t="text.nav.book"></a></li>
+        </ul>
+        <div class="lang" role="group" aria-label="Bahasa / Language">
+          <button type="button" data-lang-btn="ms" aria-pressed="true" lang="ms">BM</button>
+          <button type="button" data-lang-btn="en" aria-pressed="false" lang="en">EN</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="shell hero__grid">
+        <div class="hero__media">
+          <img src="images/hero-rumah.svg" width="1200" height="800" alt="" data-attr="alt:text.hero.imageAlt">
+        </div>
+        <div class="hero__panel">
+          <p class="hero__kicker" data-t="text.hero.kicker"></p>
+          <h1 id="hero-title" data-t="text.hero.title"></h1>
+          <p class="hero__desc" data-t="business.description"></p>
+          <p class="hero__price"><span data-t="text.hero.from"></span> <strong data-t="rates.weekday" data-format="rm"></strong> / <span data-t="text.hero.perNight"></span></p>
+          <a class="btn" href="#book" data-t="text.hero.cta"></a>
+        </div>
+      </div>
+      <div class="shell">
+        <h2 class="visually-hidden" data-t="text.overview.title"></h2>
+        <dl class="stats" data-list="stats">
+          <template><div><dt data-t="value"></dt><dd data-t="label"></dd></div></template>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section" id="rooms" aria-labelledby="rooms-title">
+      <div class="shell">
+        <p class="kicker" data-t="text.rooms.kicker"></p>
+        <h2 id="rooms-title" data-t="text.rooms.title"></h2>
+        <div class="rooms" data-list="rooms">
+          <template>
+            <article class="room">
+              <img data-attr="src:image;alt:alt" src="data:," alt="" width="1200" height="800" loading="lazy">
+              <div class="room__body">
+                <h3 data-t="name"></h3>
+                <dl class="room__meta">
+                  <div><dt data-t="$.text.rooms.beds"></dt><dd data-t="beds"></dd></div>
+                  <div><dt data-t="$.text.rooms.sleeps"></dt><dd data-t="guests"></dd></div>
+                </dl>
+                <p data-t="features"></p>
+              </div>
+            </article>
+          </template>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tint" id="facilities" aria-labelledby="facilities-title">
+      <div class="shell">
+        <p class="kicker" data-t="text.facilities.kicker"></p>
+        <h2 id="facilities-title" data-t="text.facilities.title"></h2>
+        <div class="facilities" data-list="facilities">
+          <template>
+            <div class="facility-group">
+              <h3 data-t="group"></h3>
+              <ul data-list="items"><template><li data-t="_value"></li></template></ul>
+            </div>
+          </template>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="gallery" aria-labelledby="gallery-title">
+      <div class="shell">
+        <p class="kicker" data-t="text.gallery.kicker"></p>
+        <h2 id="gallery-title" data-t="text.gallery.title"></h2>
+        <p class="muted" data-t="text.gallery.note"></p>
+        <ul class="gallery" role="list" data-list="gallery">
+          <template><li><img data-attr="src:image;alt:alt" src="data:," alt="" width="1200" height="800" loading="lazy"></li></template>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--tint" id="rates" aria-labelledby="rates-title">
+      <div class="shell rates__grid">
+        <div>
+          <p class="kicker" data-t="text.rates.kicker"></p>
+          <h2 id="rates-title" data-t="text.rates.title"></h2>
+          <p class="muted" data-t="text.rates.note"></p>
+        </div>
+        <div class="table-scroll">
+          <table class="rates">
+            <caption class="visually-hidden" data-t="text.rates.title"></caption>
+            <thead><tr><th scope="col" data-t="text.rates.type"></th><th scope="col" data-t="text.rates.price"></th></tr></thead>
+            <tbody data-list="rates.list">
+              <template><tr><th scope="row" data-t="label"></th><td data-t="price" data-format="rm"></td></tr></template>
+            </tbody>
+            <tfoot><tr><th scope="row" data-t="text.rates.deposit"></th><td data-t="rates.deposit" data-format="rm"></td></tr></tfoot>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="stay-title">
+      <div class="shell">
+        <p class="kicker" data-t="text.stay.kicker"></p>
+        <h2 id="stay-title" data-t="text.stay.title"></h2>
+        <div class="stay">
+          <div class="times">
+            <div class="time">
+              <h3 data-t="text.stay.checkin"></h3>
+              <p class="time__value" data-t="checkin.time" data-format="time"></p>
+              <p class="muted" data-t="text.stay.checkinNote"></p>
+            </div>
+            <div class="time">
+              <h3 data-t="text.stay.checkout"></h3>
+              <p class="time__value" data-t="checkout.time" data-format="time"></p>
+              <p class="muted" data-t="text.stay.checkoutNote"></p>
+            </div>
+          </div>
+          <div class="rules">
+            <h3 data-t="text.stay.rules"></h3>
+            <ol data-list="rules"><template><li data-t="_value"></li></template></ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section book" id="book" aria-labelledby="book-title">
+      <div class="shell book__grid">
+        <div>
+          <p class="kicker" data-t="text.book.kicker"></p>
+          <h2 id="book-title" data-t="text.book.title"></h2>
+          <p data-t="text.book.lead"></p>
+          <div class="estimate" aria-live="polite">
+            <p class="estimate__label" data-t="text.book.estimateLabel"></p>
+            <p class="estimate__value" id="estimate-value"></p>
+            <p class="estimate__note" data-t="text.book.estimateNote"></p>
+          </div>
+        </div>
+        <form class="form" data-wa-form="bookingMessage" novalidate>
+          <div class="field" data-field>
+            <label for="b-name" data-t="text.book.name"></label>
+            <input id="b-name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field" data-field>
+            <label for="b-phone" data-t="text.book.phone"></label>
+            <input id="b-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="012-345 6789" required>
+          </div>
+          <div class="row">
+            <div class="field" data-field>
+              <label for="b-in" data-t="text.book.checkin"></label>
+              <input id="b-in" name="checkin" type="date" data-not-past required>
+            </div>
+            <div class="field" data-field>
+              <label for="b-out" data-t="text.book.checkout"></label>
+              <input id="b-out" name="checkout" type="date" data-after="checkin" data-not-past required>
+            </div>
+          </div>
+          <div class="field" data-field>
+            <label for="b-guests" data-t="text.book.guests"></label>
+            <input id="b-guests" name="guests" type="number" min="1" max="10" value="4" required>
+          </div>
+          <div class="field" data-field>
+            <label for="b-notes" data-t="text.book.notes"></label>
+            <textarea id="b-notes" name="notes" rows="3"></textarea>
+          </div>
+          <input type="hidden" name="estimate" id="b-estimate" value="-">
+          <button class="btn" type="submit" data-t="text.book.submit"></button>
+          <p class="form-status" role="alert" hidden></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell footer__grid">
+      <div>
+        <p class="footer__logo" data-t="business.name"></p>
+        <p data-t="business.tagline"></p>
+      </div>
+      <div>
+        <h2 class="footer__title" data-t="text.footer.contact"></h2>
+        <address data-t="business.address"></address>
+        <p><a data-tel href="#" data-t="business.phone"></a> · <a data-mail href="#" data-t="business.email"></a></p>
+        <ul class="social" role="list">
+          <li><a data-wa href="#">WhatsApp</a></li>
+          <li><a data-social="facebook" href="#">Facebook</a></li>
+          <li><a data-social="instagram" href="#">Instagram</a></li>
+          <li><a data-social="tiktok" href="#">TikTok</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="shell footer__base">© <span data-year></span> <span data-t="business.name"></span>. <span data-t="text.footer.rights"></span> <span data-t="text.footer.demo"></span></p>
+  </footer>
+
+  <noscript><p class="noscript">Sila aktifkan JavaScript untuk memaparkan kandungan laman ini. / Please enable JavaScript to display this page's content.</p></noscript>
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ms-MY">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Website Templates Malaysia — 10 Templat Laman Web Percuma untuk Perniagaan Malaysia</title>
+  <meta name="description" content="Koleksi templat laman web statik, responsif dan dwibahasa (BM/EN) untuk PKS, peniaga kecil dan pekerja bebas di Malaysia. Sumber terbuka di bawah lesen MIT.">
+  <meta name="theme-color" content="#0f2d2a">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Website Templates Malaysia — 10 Templat Laman Web Percuma untuk Perniagaan Malaysia">
+  <meta property="og:description" content="Koleksi templat laman web statik, responsif dan dwibahasa (BM/EN) untuk perniagaan Malaysia.">
+  <meta property="og:image" content="docs/screenshots/showcase-desktop.webp">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/core/wtm-base.css">
+  <link rel="stylesheet" href="assets/css/showcase.css">
+  <script src="assets/js/showcase-config.js" defer></script>
+  <script src="assets/core/wtm-core.js" defer></script>
+  <script src="assets/js/showcase.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-t="text.skip">Langkau ke kandungan</a>
+
+  <header class="header">
+    <div class="wrap header__inner">
+      <a class="brand" href="#main">
+        <img src="assets/img/favicon.svg" width="34" height="34" alt="">
+        <span>Website Templates <strong>Malaysia</strong></span>
+      </a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-controls="site-nav" aria-expanded="false"><span data-nav-label>Buka menu</span></button>
+      <nav class="nav" id="site-nav" aria-label="Utama / Main">
+        <ul role="list">
+          <li><a href="#templates" data-t="text.nav.templates"></a></li>
+          <li><a href="#guide" data-t="text.nav.guide"></a></li>
+          <li><a href="#download" data-t="text.nav.download"></a></li>
+          <li><a href="#license" data-t="text.nav.license"></a></li>
+          <li><a data-attr="href:repo" href="https://github.com/hazimibakeri-dot/website-templates-malaysia">GitHub</a></li>
+        </ul>
+        <div class="lang" role="group" aria-label="Bahasa / Language">
+          <button type="button" data-lang-btn="ms" aria-pressed="true" lang="ms">BM</button>
+          <button type="button" data-lang-btn="en" aria-pressed="false" lang="en">EN</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero__inner">
+        <p class="eyebrow" data-t="text.hero.eyebrow"></p>
+        <h1 id="hero-title" data-t="text.hero.title"></h1>
+        <p class="hero__lead" data-t="text.hero.lead"></p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#templates" data-t="text.hero.cta"></a>
+          <a class="btn btn--ghost" data-attr="href:repo" href="https://github.com/hazimibakeri-dot/website-templates-malaysia" data-t="text.hero.cta2"></a>
+        </div>
+        <dl class="facts" data-list="text.facts">
+          <template><div><dt data-t="value"></dt><dd data-t="label"></dd></div></template>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section" id="templates" aria-labelledby="templates-title">
+      <div class="wrap">
+        <div class="catalogue__head">
+          <h2 id="templates-title" data-t="text.catalogue.title"></h2>
+          <p class="count" aria-live="polite"><span id="visible-count">10</span> <span data-t="text.catalogue.showing"></span></p>
+        </div>
+        <div class="filters" role="group" data-attr="aria-label:text.catalogue.filter" data-list="categories">
+          <template><button type="button" class="filter" data-attr="data-filter:id" aria-pressed="false" data-t="name"></button></template>
+        </div>
+        <ul class="cards" role="list" id="template-list" data-list="templates">
+          <template>
+            <li class="card" data-attr="data-category:category">
+              <div class="card__shots">
+                <img class="card__desktop" data-attr="src:shotDesktop;alt:$.text.catalogue.shotDesktop" src="data:," alt="" width="1440" height="900" loading="lazy">
+                <img class="card__mobile" data-attr="src:shotMobile;alt:$.text.catalogue.shotMobile" src="data:," alt="" width="390" height="844" loading="lazy">
+              </div>
+              <div class="card__body">
+                <p class="card__meta"><span data-t="code"></span> · <span data-t="categoryName"></span></p>
+                <h3 data-t="name"></h3>
+                <p data-t="desc"></p>
+                <p class="card__features" data-t="features"></p>
+                <div class="card__actions">
+                  <a class="btn btn--primary btn--small" data-attr="href:preview" href="#" data-t="$.text.catalogue.preview"></a>
+                  <a class="btn btn--ghost btn--small" data-attr="href:source" href="#" data-t="$.text.catalogue.source"></a>
+                </div>
+              </div>
+            </li>
+          </template>
+        </ul>
+        <p class="empty" id="catalogue-empty" hidden data-t="text.catalogue.empty"></p>
+      </div>
+    </section>
+
+    <section class="section section--tint" aria-labelledby="features-title">
+      <div class="wrap">
+        <h2 id="features-title" data-t="text.features.title"></h2>
+        <ul class="features" role="list" data-list="text.features.list">
+          <template><li><h3 data-t="title"></h3><p data-t="desc"></p></li></template>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="guide" aria-labelledby="guide-title">
+      <div class="wrap guide">
+        <div>
+          <h2 id="guide-title" data-t="text.guide.title"></h2>
+          <p data-t="text.guide.lead"></p>
+          <p class="callout" data-t="text.guide.limit"></p>
+          <p><a href="docs/beginner-guide.md" data-t="text.guide.more"></a></p>
+        </div>
+        <ol class="steps" role="list" data-list="steps">
+          <template><li><span class="steps__n" aria-hidden="true" data-t="_index"></span><div><h3 data-t="title"></h3><p data-t="desc"></p></div></li></template>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section--dark" id="download" aria-labelledby="download-title">
+      <div class="wrap download">
+        <div>
+          <h2 id="download-title" data-t="text.download.title"></h2>
+          <p data-t="text.download.lead"></p>
+        </div>
+        <div class="download__box">
+          <a class="btn btn--light" data-attr="href:repoZip" href="https://github.com/hazimibakeri-dot/website-templates-malaysia/archive/refs/heads/main.zip" data-t="text.download.zip"></a>
+          <p data-t="text.download.clone"></p>
+          <pre><code>git clone https://github.com/hazimibakeri-dot/website-templates-malaysia.git</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="license" aria-labelledby="license-title">
+      <div class="wrap license">
+        <h2 id="license-title" data-t="text.license.title"></h2>
+        <p data-t="text.license.body"></p>
+        <p data-t="text.license.credit"></p>
+        <p class="license__links"><a href="LICENSE" data-t="text.license.licenseLink"></a> · <a href="THIRD_PARTY_NOTICES.md" data-t="text.license.notices"></a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <p><strong>Website Templates Malaysia</strong> v1.0.0 · Kiyora Tech</p>
+      <p>© <span data-year></span> Kiyora Tech. <span data-t="text.footer.rights"></span></p>
+    </div>
+  </footer>
+
+  <noscript><p class="noscript">Sila aktifkan JavaScript untuk memaparkan kandungan laman ini. / Please enable JavaScript to display this page's content.</p></noscript>
+</body>
+</html>

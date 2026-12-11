@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ms-MY">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kedai Kopi Batu Lima — Sarapan, Nasi Campur &amp; Teh Tarik</title>
+  <meta name="description" content="Menu kopitiam, harga, waktu operasi dan tempahan meja melalui WhatsApp.">
+  <meta name="theme-color" content="#7a2e1f">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Kedai Kopi Batu Lima — Sarapan, Nasi Campur &amp; Teh Tarik">
+  <meta property="og:description" content="Menu kopitiam, harga, waktu operasi dan tempahan meja melalui WhatsApp.">
+  <meta property="og:image" content="images/hero-nasi-lemak.svg">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/wtm-base.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="config.js" defer></script>
+  <script src="js/wtm-core.js" defer></script>
+  <script src="js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-t="text.skip">Langkau ke kandungan</a>
+
+  <header class="header">
+    <div class="header__inner">
+      <a class="wordmark" href="#main">
+        <span class="wordmark__small">Kedai Kopi</span>
+        <span class="wordmark__big" data-t="business.logoText"></span>
+      </a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-controls="site-nav" aria-expanded="false">
+        <span data-nav-label>Buka menu</span>
+      </button>
+      <nav class="nav" id="site-nav" aria-label="Utama / Main">
+        <ul role="list">
+          <li><a href="#about" data-t="text.nav.about"></a></li>
+          <li><a href="#menu" data-t="text.nav.menu"></a></li>
+          <li><a href="#visit" data-t="text.nav.hours"></a></li>
+          <li><a href="#reserve" class="nav__reserve" data-t="text.nav.reserve"></a></li>
+        </ul>
+        <div class="lang" role="group" aria-label="Bahasa / Language">
+          <button type="button" data-lang-btn="ms" aria-pressed="true" lang="ms">BM</button>
+          <button type="button" data-lang-btn="en" aria-pressed="false" lang="en">EN</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero__img" src="images/hero-nasi-lemak.svg" width="1200" height="800" alt="" data-attr="alt:text.hero.imageAlt">
+      <div class="hero__card">
+        <p class="hero__kicker" data-t="text.hero.kicker"></p>
+        <h1 id="hero-title" data-t="text.hero.title"></h1>
+        <p data-t="text.hero.lead"></p>
+        <div class="hero__actions">
+          <a class="btn btn--solid" href="#menu" data-t="text.hero.cta"></a>
+          <a class="btn btn--ghost" href="#reserve" data-t="text.hero.cta2"></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="wrap about__grid">
+        <img src="images/kedai.svg" width="1200" height="800" alt="" data-attr="alt:text.about.imageAlt" loading="lazy">
+        <div>
+          <p class="kicker" data-t="text.about.kicker"></p>
+          <h2 id="about-title" data-t="text.about.title"></h2>
+          <p data-t="text.about.body"></p>
+          <ul class="stars" data-list="text.about.points">
+            <template><li data-t="_value"></li></template>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu" id="menu" aria-labelledby="menu-title">
+      <div class="wrap">
+        <header class="menu__head">
+          <p class="kicker" data-t="text.menu.kicker"></p>
+          <h2 id="menu-title" data-t="text.menu.title"></h2>
+          <p class="menu__note" data-t="text.menu.note"></p>
+        </header>
+        <div class="menu__filters" role="group" data-attr="aria-label:text.menu.filterLabel">
+          <button type="button" class="chip" data-cat="all" aria-pressed="true" data-t="text.menu.all"></button>
+          <span class="menu__chips" data-list="menu">
+            <template><button type="button" class="chip" data-attr="data-cat:id" aria-pressed="false" data-t="name"></button></template>
+          </span>
+        </div>
+        <div class="menu__board" data-list="menu" id="menu-board">
+          <template>
+            <section class="menu-cat" data-attr="data-cat:id;aria-label:name">
+              <h3 class="menu-cat__title" data-t="name"></h3>
+              <ul class="menu-items" role="list" data-list="items">
+                <template>
+                  <li class="dish">
+                    <div class="dish__line">
+                      <span class="dish__name" data-t="name"></span>
+                      <span class="dish__dots" aria-hidden="true"></span>
+                      <span class="dish__price" data-t="price" data-format="rm"></span>
+                    </div>
+                    <p class="dish__desc">
+                      <span data-t="desc"></span>
+                      <span class="tag tag--hot" data-if="spicy" data-t="$.text.menu.spicy"></span>
+                      <span class="tag" data-if="popular" data-t="$.text.menu.popular"></span>
+                    </p>
+                  </li>
+                </template>
+              </ul>
+            </section>
+          </template>
+        </div>
+        <p class="menu__empty" data-empty-for="menu-board" hidden data-t="text.menu.empty"></p>
+      </div>
+    </section>
+
+    <section class="feature" aria-labelledby="feature-title">
+      <div class="wrap feature__grid">
+        <div>
+          <h2 id="feature-title" data-t="text.feature.title"></h2>
+          <p data-t="text.feature.body"></p>
+        </div>
+        <img src="images/teh-tarik.svg" width="1200" height="800" alt="" data-attr="alt:text.feature.imageAlt" loading="lazy">
+      </div>
+    </section>
+
+    <section class="visit" id="visit" aria-labelledby="visit-title">
+      <div class="wrap">
+        <p class="kicker" data-t="text.visit.kicker"></p>
+        <h2 id="visit-title" data-t="text.visit.title"></h2>
+        <div class="visit__grid">
+          <div class="visit__card">
+            <h3 data-t="text.visit.hours"></h3>
+            <table class="hours">
+              <caption class="visually-hidden" data-t="text.visit.hours"></caption>
+              <tbody data-list="hours">
+                <template><tr><th scope="row" data-t="days"></th><td data-t="open" data-format="hours"></td></tr></template>
+              </tbody>
+            </table>
+            <p class="small" data-t="hoursNote"></p>
+          </div>
+          <div class="visit__card">
+            <h3 data-t="text.visit.location"></h3>
+            <address data-t="business.address"></address>
+            <p class="small" data-t="text.visit.parking"></p>
+            <p class="visit__links">
+              <a class="btn btn--ghost" data-tel href="#" data-t="text.visit.call"></a>
+              <a class="btn btn--ghost" data-if="business.mapUrl" data-attr="href:business.mapUrl" href="#" target="_blank" rel="noopener" data-t="text.visit.map"></a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="reserve" id="reserve" aria-labelledby="reserve-title">
+      <div class="wrap reserve__grid">
+        <div>
+          <p class="kicker" data-t="text.reserve.kicker"></p>
+          <h2 id="reserve-title" data-t="text.reserve.title"></h2>
+          <p data-t="text.reserve.lead"></p>
+        </div>
+        <form class="form" data-wa-form="reservationMessage" novalidate>
+          <div class="field" data-field>
+            <label for="r-name" data-t="text.reserve.name"></label>
+            <input id="r-name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field" data-field>
+            <label for="r-phone" data-t="text.reserve.phone"></label>
+            <input id="r-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="012-345 6789" required>
+          </div>
+          <div class="field-row">
+            <div class="field" data-field>
+              <label for="r-date" data-t="text.reserve.date"></label>
+              <input id="r-date" name="date" type="date" data-not-past required>
+            </div>
+            <div class="field" data-field>
+              <label for="r-time" data-t="text.reserve.time"></label>
+              <select id="r-time" name="time" data-list="timeSlots" required>
+                <template><option data-attr="value:_value" data-t="_value" data-format="time"></option></template>
+              </select>
+            </div>
+            <div class="field" data-field>
+              <label for="r-pax" data-t="text.reserve.pax"></label>
+              <input id="r-pax" name="pax" type="number" min="1" max="30" value="2" required>
+            </div>
+          </div>
+          <div class="field" data-field>
+            <label for="r-notes" data-t="text.reserve.notes"></label>
+            <textarea id="r-notes" name="notes" rows="3" data-attr="placeholder:text.reserve.notesHint"></textarea>
+          </div>
+          <button class="btn btn--solid" type="submit" data-t="text.reserve.submit"></button>
+          <p class="form-status" role="alert" hidden></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <p class="footer__name" data-t="business.name"></p>
+      <p data-t="business.tagline"></p>
+      <ul class="social" role="list">
+        <li><a data-social="facebook" href="#">Facebook</a></li>
+        <li><a data-social="instagram" href="#">Instagram</a></li>
+        <li><a data-social="tiktok" href="#">TikTok</a></li>
+        <li><a data-wa href="#">WhatsApp</a></li>
+      </ul>
+      <p class="small">© <span data-year></span> <span data-t="business.name"></span>. <span data-t="text.footer.rights"></span> <span data-t="text.footer.demo"></span></p>
+    </div>
+  </footer>
+
+  <noscript><p class="noscript">Sila aktifkan JavaScript untuk memaparkan kandungan laman ini. / Please enable JavaScript to display this page's content.</p></noscript>
+</body>
+</html>

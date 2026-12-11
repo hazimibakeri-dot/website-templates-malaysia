@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ms-MY">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sambal Bilis Garing 250 g — Pesan melalui WhatsApp | Sambal Garing Seri</title>
+  <meta name="description" content="Sambal bilis garing buatan kecil. Lihat bahan, pakej harga dan kos penghantaran ke seluruh Malaysia.">
+  <meta name="theme-color" content="#9f1f17">
+  <meta property="og:type" content="product">
+  <meta property="og:title" content="Sambal Bilis Garing 250 g — Pesan melalui WhatsApp | Sambal Garing Seri">
+  <meta property="og:description" content="Sambal bilis garing buatan kecil. Lihat bahan, pakej harga dan kos penghantaran ke seluruh Malaysia.">
+  <meta property="og:image" content="images/produk-utama.svg">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/wtm-base.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="config.js" defer></script>
+  <script src="js/wtm-core.js" defer></script>
+  <script src="js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-t="text.skip">Langkau ke kandungan</a>
+
+  <header class="header">
+    <div class="frame header__inner">
+      <a class="brand" href="#main" data-t="business.name"></a>
+      <div class="header__actions">
+        <div class="lang" role="group" aria-label="Bahasa / Language">
+          <button type="button" data-lang-btn="ms" aria-pressed="true" lang="ms">BM</button>
+          <button type="button" data-lang-btn="en" aria-pressed="false" lang="en">EN</button>
+        </div>
+        <nav class="header__nav" data-attr="aria-label:text.navLabel">
+          <a class="header__link" href="#pricing" data-t="text.navPricing"></a>
+          <a class="btn btn--small" href="#order" data-t="text.order"></a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="frame hero__grid">
+        <div class="hero__copy">
+          <p class="hero__made" data-t="text.hero.made"></p>
+          <h1 id="hero-title" data-t="product.name"></h1>
+          <p class="hero__tagline" data-t="product.tagline"></p>
+          <p class="hero__price"><span data-t="text.hero.from"></span> <strong data-t="product.priceFrom" data-format="rm"></strong> <span>/ <span data-t="product.size"></span></span></p>
+          <a class="btn btn--light" href="#order" data-t="text.order"></a>
+        </div>
+        <div class="hero__media">
+          <img src="images/produk-utama.svg" width="1200" height="800" alt="" data-attr="alt:text.hero.imageAlt">
+          <p class="sticker" aria-hidden="true"><span data-t="product.size"></span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="benefits" aria-labelledby="benefits-title">
+      <div class="frame">
+        <h2 id="benefits-title" data-t="text.benefits.title"></h2>
+        <ol class="benefit-list" role="list" data-list="benefits">
+          <template>
+            <li class="benefit">
+              <span class="benefit__n" aria-hidden="true" data-t="_index"></span>
+              <h3 data-t="title"></h3>
+              <p data-t="desc"></p>
+            </li>
+          </template>
+        </ol>
+      </div>
+    </section>
+
+    <section class="gallery-sec" aria-labelledby="gallery-title">
+      <div class="frame">
+        <h2 id="gallery-title" data-t="text.gallery.title"></h2>
+      </div>
+      <ul class="gallery" role="list" data-list="gallery">
+        <template><li><img data-attr="src:image;alt:alt" src="data:," alt="" width="1200" height="800" loading="lazy"></li></template>
+      </ul>
+    </section>
+
+    <section class="specs" aria-labelledby="specs-title">
+      <div class="frame specs__grid">
+        <h2 id="specs-title" data-t="text.specs.title"></h2>
+        <div>
+          <dl class="spec-list" data-list="specs">
+            <template><div class="spec"><dt data-t="label"></dt><dd data-t="value"></dd></div></template>
+          </dl>
+          <p class="fine" data-t="specsNote"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="pricing" id="pricing" aria-labelledby="pricing-title">
+      <div class="frame">
+        <h2 id="pricing-title" data-t="text.pricing.title"></h2>
+        <ul class="packages" role="list" data-list="packages">
+          <template>
+            <li class="package" data-attr="data-featured:featured">
+              <p class="package__flag" data-if="featured" data-t="$.text.pricing.popular"></p>
+              <h3 data-t="name"></h3>
+              <p class="package__price" data-t="price" data-format="rm"></p>
+              <p class="package__note" data-t="note"></p>
+              <button type="button" class="btn package__btn" data-attr="data-package:id" data-t="$.text.pricing.choose"></button>
+            </li>
+          </template>
+        </ul>
+      </div>
+    </section>
+
+    <section class="order" id="order" aria-labelledby="order-title">
+      <div class="frame order__grid">
+        <div>
+          <h2 id="order-title" data-t="text.form.title"></h2>
+          <p data-t="text.form.lead"></p>
+          <dl class="summary" aria-live="polite">
+            <div><dt data-t="text.form.subtotal"></dt><dd id="sum-sub">-</dd></div>
+            <div><dt data-t="text.form.shipping"></dt><dd id="sum-ship">-</dd></div>
+            <div class="summary__total"><dt data-t="text.form.total"></dt><dd id="sum-total">-</dd></div>
+          </dl>
+        </div>
+        <form class="form" id="order-form" data-wa-form="orderMessage" novalidate>
+          <div class="two">
+            <div class="field" data-field>
+              <label for="o-package" data-t="text.form.package"></label>
+              <select id="o-package" name="package" data-list="packages" required>
+                <template><option data-attr="value:id" data-t="name"></option></template>
+              </select>
+            </div>
+            <div class="field" data-field>
+              <label for="o-qty" data-t="text.form.qty"></label>
+              <input id="o-qty" name="qty" type="number" min="1" max="20" value="1" required>
+            </div>
+          </div>
+          <div class="two">
+            <div class="field" data-field>
+              <label for="o-delivery" data-t="text.form.delivery"></label>
+              <select id="o-delivery" name="delivery" data-list="delivery" required>
+                <template><option data-attr="value:id" data-t="name"></option></template>
+              </select>
+            </div>
+            <div class="field" data-field>
+              <label for="o-state" data-t="text.form.state"></label>
+              <select id="o-state" name="state" data-list="states" required>
+                <template><option data-attr="value:_value" data-t="_value"></option></template>
+              </select>
+            </div>
+          </div>
+          <div class="field" data-field>
+            <label for="o-name" data-t="text.form.name"></label>
+            <input id="o-name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field" data-field>
+            <label for="o-phone" data-t="text.form.phone"></label>
+            <input id="o-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="012-345 6789" required>
+          </div>
+          <div class="field" data-field>
+            <label for="o-address" data-t="text.form.address"></label>
+            <textarea id="o-address" name="address" rows="3" autocomplete="street-address" required data-attr="placeholder:text.form.addressHint"></textarea>
+          </div>
+          <input type="hidden" name="total" id="o-total" value="-">
+          <button class="btn" type="submit" data-t="text.form.submit"></button>
+          <p class="form-status" role="alert" hidden></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="faq" aria-labelledby="faq-title">
+      <div class="frame faq__inner">
+        <h2 id="faq-title" data-t="text.faq.title"></h2>
+        <div data-list="faq">
+          <template><details><summary data-t="q"></summary><p data-t="a"></p></details></template>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="frame footer__inner">
+      <p><strong data-t="business.name"></strong> · <span data-t="business.seller"></span></p>
+      <ul class="social" role="list">
+        <li><a data-wa href="#">WhatsApp</a></li>
+        <li><a data-social="facebook" href="#">Facebook</a></li>
+        <li><a data-social="instagram" href="#">Instagram</a></li>
+        <li><a data-social="tiktok" href="#">TikTok</a></li>
+        <li><a data-social="shopee" href="#">Shopee</a></li>
+      </ul>
+      <p class="fine">© <span data-year></span> <span data-t="business.name"></span>. <span data-t="text.footer.rights"></span> <span data-t="text.footer.demo"></span></p>
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <p><span data-t="text.hero.from"></span> <strong data-t="product.priceFrom" data-format="rm"></strong></p>
+    <a class="btn btn--small" href="#order" data-t="text.order"></a>
+  </div>
+
+  <noscript><p class="noscript">Sila aktifkan JavaScript untuk memaparkan kandungan laman ini. / Please enable JavaScript to display this page's content.</p></noscript>
+</body>
+</html>

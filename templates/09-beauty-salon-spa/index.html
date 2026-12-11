@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ms-MY">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Seri Ayu Salon &amp; Spa, Alor Setar — Rambut, Wajah, Urutan &amp; Kuku</title>
+  <meta name="description" content="Senarai rawatan dan harga, waktu operasi dan temu janji melalui WhatsApp di Seri Ayu Salon &amp; Spa.">
+  <meta name="theme-color" content="#6b3a3a">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Seri Ayu Salon &amp; Spa, Alor Setar — Rambut, Wajah, Urutan &amp; Kuku">
+  <meta property="og:description" content="Senarai rawatan dan harga, waktu operasi dan temu janji melalui WhatsApp.">
+  <meta property="og:image" content="images/hero-spa.svg">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/wtm-base.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="config.js" defer></script>
+  <script src="js/wtm-core.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-t="text.skip">Langkau ke kandungan</a>
+
+  <header class="header">
+    <div class="inner header__top">
+      <div class="lang" role="group" aria-label="Bahasa / Language">
+        <button type="button" data-lang-btn="ms" aria-pressed="true" lang="ms">BM</button>
+        <button type="button" data-lang-btn="en" aria-pressed="false" lang="en">EN</button>
+      </div>
+      <a class="logo" href="#main"><span data-t="business.logoText"></span><small>Salon &amp; Spa</small></a>
+      <a class="header__book" href="#book" data-t="text.nav.book"></a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-controls="site-nav" aria-expanded="false"><span data-nav-label>Buka menu</span></button>
+    </div>
+    <nav class="nav" id="site-nav" aria-label="Utama / Main">
+      <ul role="list">
+        <li><a href="#treatments" data-t="text.nav.treatments"></a></li>
+        <li><a href="#gallery" data-t="text.nav.gallery"></a></li>
+        <li><a href="#visit" data-t="text.nav.visit"></a></li>
+        <li><a href="#faq" data-t="text.nav.faq"></a></li>
+        <li class="nav__mobile-book"><a href="#book" data-t="text.nav.book"></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="inner hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow" data-t="text.hero.eyebrow"></p>
+          <h1 id="hero-title" data-t="text.hero.title"></h1>
+          <p class="hero__lead" data-t="text.hero.lead"></p>
+          <div class="hero__actions">
+            <a class="btn" href="#book" data-t="text.hero.cta"></a>
+            <a class="btn btn--text" href="#treatments" data-t="text.hero.cta2"></a>
+          </div>
+        </div>
+        <div class="hero__arch"><img src="images/hero-spa.svg" width="1200" height="800" alt="" data-attr="alt:text.hero.imageAlt"></div>
+      </div>
+    </section>
+
+    <section class="section" id="treatments" aria-labelledby="treatments-title">
+      <div class="inner">
+        <div class="section__head">
+          <p class="eyebrow" data-t="text.treatments.eyebrow"></p>
+          <h2 id="treatments-title" data-t="text.treatments.title"></h2>
+        </div>
+        <div class="menu" data-list="categories">
+          <template>
+            <section class="menu__cat" data-attr="aria-label:name">
+              <h3 data-t="name"></h3>
+              <ul role="list" data-list="items">
+                <template>
+                  <li class="treat">
+                    <span class="treat__name" data-t="name"></span>
+                    <span class="treat__dur" data-t="duration"></span>
+                    <span class="treat__price"><span class="treat__from" data-if="from" data-t="$.text.treatments.from"></span> <span data-t="price" data-format="rm"></span></span>
+                  </li>
+                </template>
+              </ul>
+            </section>
+          </template>
+        </div>
+        <p class="note" data-t="text.treatments.note"></p>
+      </div>
+    </section>
+
+    <section class="section section--blush" id="gallery" aria-labelledby="gallery-title">
+      <div class="inner">
+        <div class="section__head">
+          <p class="eyebrow" data-t="text.gallery.eyebrow"></p>
+          <h2 id="gallery-title" data-t="text.gallery.title"></h2>
+        </div>
+        <ul class="gallery" role="list" data-list="gallery">
+          <template><li><img data-attr="src:image;alt:alt" src="data:," alt="" width="1200" height="800" loading="lazy"></li></template>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="visit" aria-labelledby="visit-title">
+      <div class="inner visit">
+        <div>
+          <p class="eyebrow" data-t="text.visit.eyebrow"></p>
+          <h2 id="visit-title" data-t="text.visit.title"></h2>
+          <dl class="hours" data-list="hours">
+            <template><div><dt data-t="days"></dt><dd data-t="open" data-format="hours"></dd></div></template>
+          </dl>
+        </div>
+        <div class="visit__address">
+          <h3 data-t="text.visit.address"></h3>
+          <address data-t="business.address"></address>
+          <p><a data-tel href="#" data-t="business.phone"></a></p>
+          <p><a data-mail href="#" data-t="business.email"></a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--blush" id="faq" aria-labelledby="faq-title">
+      <div class="inner narrow">
+        <div class="section__head">
+          <p class="eyebrow" data-t="text.faq.eyebrow"></p>
+          <h2 id="faq-title" data-t="text.faq.title"></h2>
+        </div>
+        <div class="faq" data-list="faq">
+          <template><details><summary data-t="q"></summary><p data-t="a"></p></details></template>
+        </div>
+      </div>
+    </section>
+
+    <section class="section book" id="book" aria-labelledby="book-title">
+      <div class="inner narrow">
+        <div class="section__head">
+          <p class="eyebrow" data-t="text.book.eyebrow"></p>
+          <h2 id="book-title" data-t="text.book.title"></h2>
+          <p data-t="text.book.lead"></p>
+        </div>
+        <form class="form" data-wa-form="appointmentMessage" novalidate>
+          <div class="field field--full" data-field>
+            <label for="a-treatment" data-t="text.book.treatment"></label>
+            <select id="a-treatment" name="treatment" data-list="treatmentOptions" required><template><option data-t="_value"></option></template></select>
+          </div>
+          <div class="field" data-field>
+            <label for="a-date" data-t="text.book.date"></label>
+            <input id="a-date" name="date" type="date" data-not-past required>
+          </div>
+          <div class="field" data-field>
+            <label for="a-slot" data-t="text.book.slot"></label>
+            <select id="a-slot" name="slot" data-list="slots"><template><option data-t="_value"></option></template></select>
+          </div>
+          <div class="field" data-field>
+            <label for="a-name" data-t="text.book.name"></label>
+            <input id="a-name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field" data-field>
+            <label for="a-phone" data-t="text.book.phone"></label>
+            <input id="a-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="012-345 6789" required>
+          </div>
+          <div class="field field--full" data-field>
+            <label for="a-notes" data-t="text.book.notes"></label>
+            <textarea id="a-notes" name="notes" rows="3"></textarea>
+          </div>
+          <div class="field--full form__actions">
+            <button class="btn" type="submit" data-t="text.book.submit"></button>
+            <p class="form-status" role="alert" hidden></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="inner footer__inner">
+      <p class="logo logo--footer"><span data-t="business.logoText"></span><small>Salon &amp; Spa</small></p>
+      <p data-t="business.tagline"></p>
+      <ul class="social" role="list">
+        <li><a data-social="instagram" href="#">Instagram</a></li>
+        <li><a data-social="facebook" href="#">Facebook</a></li>
+        <li><a data-social="tiktok" href="#">TikTok</a></li>
+        <li><a data-wa href="#">WhatsApp</a></li>
+      </ul>
+      <p class="small">© <span data-year></span> <span data-t="business.name"></span>. <span data-t="text.footer.rights"></span> <span data-t="text.footer.demo"></span></p>
+    </div>
+  </footer>
+
+  <noscript><p class="noscript">Sila aktifkan JavaScript untuk memaparkan kandungan laman ini. / Please enable JavaScript to display this page's content.</p></noscript>
+</body>
+</html>

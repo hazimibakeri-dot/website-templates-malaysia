@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ms-MY">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pusat Tuisyen Ilmu Cemerlang, Ipoh — Kelas Sekolah Rendah, Menengah &amp; SPM</title>
+  <meta name="description" content="Program tuisyen untuk Tahun 1 hingga Tingkatan 5. Lihat subjek, jadual, contoh yuran dan daftar melalui WhatsApp.">
+  <meta name="theme-color" content="#1f3d2b">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Pusat Tuisyen Ilmu Cemerlang, Ipoh — Kelas Sekolah Rendah, Menengah &amp; SPM">
+  <meta property="og:description" content="Program tuisyen untuk Tahun 1 hingga Tingkatan 5.">
+  <meta property="og:image" content="images/hero-kelas.svg">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/wtm-base.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="config.js" defer></script>
+  <script src="js/wtm-core.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-t="text.skip">Langkau ke kandungan</a>
+
+  <header class="header">
+    <div class="wrap header__inner">
+      <a class="logo" href="#main">
+        <span class="logo__badge" aria-hidden="true">A+</span>
+        <span><span class="logo__small">Pusat Tuisyen</span><span class="logo__name" data-t="business.shortName"></span></span>
+      </a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-controls="site-nav" aria-expanded="false"><span data-nav-label>Buka menu</span></button>
+      <nav class="nav" id="site-nav" aria-label="Utama / Main">
+        <ul role="list">
+          <li><a href="#programmes" data-t="text.nav.programmes"></a></li>
+          <li><a href="#schedule" data-t="text.nav.schedule"></a></li>
+          <li><a href="#fees" data-t="text.nav.fees"></a></li>
+          <li><a href="#teachers" data-t="text.nav.teachers"></a></li>
+          <li><a class="nav__cta" href="#register" data-t="text.nav.register"></a></li>
+        </ul>
+        <div class="lang" role="group" aria-label="Bahasa / Language">
+          <button type="button" data-lang-btn="ms" aria-pressed="true" lang="ms">BM</button>
+          <button type="button" data-lang-btn="en" aria-pressed="false" lang="en">EN</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero__grid">
+        <div class="hero__board">
+          <h1 id="hero-title" data-t="text.hero.title"></h1>
+          <p data-t="text.hero.lead"></p>
+          <ul class="hero__notes" role="list" data-list="text.hero.notes"><template><li data-t="_value"></li></template></ul>
+          <div class="hero__actions">
+            <a class="btn btn--yellow" href="#register" data-t="text.hero.cta"></a>
+            <a class="btn btn--chalk" href="#schedule" data-t="text.hero.cta2"></a>
+          </div>
+        </div>
+        <img src="images/hero-kelas.svg" width="1200" height="800" alt="" data-attr="alt:text.hero.imageAlt">
+      </div>
+    </section>
+
+    <section class="section about" aria-labelledby="about-title">
+      <div class="wrap narrow">
+        <h2 id="about-title" data-t="text.about.title"></h2>
+        <p class="lead" data-t="text.about.body"></p>
+      </div>
+    </section>
+
+    <section class="section paper" id="programmes" aria-labelledby="programmes-title">
+      <div class="wrap">
+        <h2 id="programmes-title" data-t="text.programmes.title"></h2>
+        <div class="programmes" data-list="programmes">
+          <template>
+            <article class="programme">
+              <p class="programme__years" data-t="years"></p>
+              <h3 data-t="level"></h3>
+              <p data-t="desc"></p>
+              <p class="programme__size" data-t="size"></p>
+            </article>
+          </template>
+        </div>
+        <h3 class="sub-title" data-t="text.subjects.title"></h3>
+        <ul class="subjects" role="list" data-list="subjects"><template><li data-t="name"></li></template></ul>
+      </div>
+    </section>
+
+    <section class="section" id="schedule" aria-labelledby="schedule-title">
+      <div class="wrap">
+        <h2 id="schedule-title" data-t="text.schedule.title"></h2>
+        <div class="table-scroll" tabindex="0" role="region" data-attr="aria-label:text.schedule.title">
+          <table class="timetable">
+            <caption class="visually-hidden" data-t="text.schedule.title"></caption>
+            <thead>
+              <tr>
+                <th scope="col" data-t="text.schedule.day"></th>
+                <th scope="col" data-t="programmes.0.level"></th>
+                <th scope="col" data-t="programmes.1.level"></th>
+                <th scope="col" data-t="programmes.2.level"></th>
+              </tr>
+            </thead>
+            <tbody data-list="schedule">
+              <template><tr><th scope="row" data-t="day"></th><td data-t="rendah"></td><td data-t="menengah"></td><td data-t="spm"></td></tr></template>
+            </tbody>
+          </table>
+        </div>
+        <p class="note" data-t="text.schedule.note"></p>
+      </div>
+    </section>
+
+    <section class="section paper" id="fees" aria-labelledby="fees-title">
+      <div class="wrap">
+        <h2 id="fees-title" data-t="text.fees.title"></h2>
+        <div class="table-scroll">
+          <table class="fees">
+            <caption class="visually-hidden" data-t="text.fees.title"></caption>
+            <thead><tr><th scope="col" data-t="text.fees.level"></th><th scope="col" data-t="text.fees.perSubject"></th><th scope="col" data-t="text.fees.package"></th></tr></thead>
+            <tbody data-list="fees">
+              <template><tr><th scope="row" data-t="level"></th><td><strong data-t="perSubject" data-format="rm"></strong></td><td><strong data-t="package" data-format="rm"></strong> <span class="muted">(<span data-t="packageNote"></span>)</span></td></tr></template>
+            </tbody>
+          </table>
+        </div>
+        <p class="note"><span data-t="text.fees.registration"></span>: <strong data-t="registrationFee" data-format="rm"></strong>. <span data-t="text.fees.note"></span></p>
+      </div>
+    </section>
+
+    <section class="section" id="teachers" aria-labelledby="teachers-title">
+      <div class="wrap">
+        <h2 id="teachers-title" data-t="text.teachers.title"></h2>
+        <p class="note" data-t="text.teachers.note"></p>
+        <ul class="teachers" role="list" data-list="teachers">
+          <template>
+            <li class="teacher">
+              <span class="teacher__avatar" aria-hidden="true" data-t="initials"></span>
+              <div>
+                <h3 data-t="name"></h3>
+                <p class="teacher__subject" data-t="subject"></p>
+                <p data-t="bio"></p>
+              </div>
+            </li>
+          </template>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section paper" aria-labelledby="faq-title">
+      <div class="wrap narrow">
+        <h2 id="faq-title" data-t="text.faq.title"></h2>
+        <div class="faq" data-list="faq">
+          <template><details><summary data-t="q"></summary><p data-t="a"></p></details></template>
+        </div>
+      </div>
+    </section>
+
+    <section class="section register" id="register" aria-labelledby="register-title">
+      <div class="wrap register__grid">
+        <div>
+          <h2 id="register-title" data-t="text.register.title"></h2>
+          <p data-t="text.register.lead"></p>
+          <div class="info">
+            <p><a data-tel href="#" data-t="business.phone"></a> · <a data-mail href="#" data-t="business.email"></a></p>
+            <address data-t="business.address"></address>
+            <h3 data-t="text.register.hours"></h3>
+            <ul class="hours" role="list" data-list="hours"><template><li><span data-t="days"></span>: <span data-t="open" data-format="hours"></span></li></template></ul>
+          </div>
+        </div>
+        <form class="form" data-wa-form="registerMessage" novalidate>
+          <div class="field" data-field>
+            <label for="g-parent" data-t="text.register.parent"></label>
+            <input id="g-parent" name="parent" type="text" autocomplete="name" required>
+          </div>
+          <div class="field" data-field>
+            <label for="g-phone" data-t="text.register.phone"></label>
+            <input id="g-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="012-345 6789" required>
+          </div>
+          <div class="pair">
+            <div class="field" data-field>
+              <label for="g-student" data-t="text.register.student"></label>
+              <input id="g-student" name="student" type="text" required>
+            </div>
+            <div class="field" data-field>
+              <label for="g-level" data-t="text.register.level"></label>
+              <select id="g-level" name="level" data-list="programmes" required>
+                <template><option data-attr="value:id" data-t="years"></option></template>
+              </select>
+            </div>
+          </div>
+          <fieldset class="checks" data-require-one>
+            <legend data-t="text.register.subjects"></legend>
+            <div class="checks__grid" data-list="subjects">
+              <template><div class="check"><input type="checkbox" name="subjects" data-attr="id:id;value:id"><label data-attr="for:id" data-t="name"></label></div></template>
+            </div>
+          </fieldset>
+          <fieldset class="radios">
+            <legend data-t="text.register.mode"></legend>
+            <div class="check"><input type="radio" id="mode-physical" name="mode" value="physical" checked><label for="mode-physical" data-t="text.register.physical"></label></div>
+            <div class="check"><input type="radio" id="mode-online" name="mode" value="online"><label for="mode-online" data-t="text.register.online"></label></div>
+          </fieldset>
+          <div class="field" data-field>
+            <label for="g-notes" data-t="text.register.notes"></label>
+            <textarea id="g-notes" name="notes" rows="3"></textarea>
+          </div>
+          <button class="btn btn--green" type="submit" data-t="text.register.submit"></button>
+          <p class="form-status" role="alert" hidden></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <p class="footer__name" data-t="business.name"></p>
+      <p data-t="business.tagline"></p>
+      <ul class="social" role="list">
+        <li><a data-wa href="#">WhatsApp</a></li>
+        <li><a data-social="facebook" href="#">Facebook</a></li>
+        <li><a data-social="instagram" href="#">Instagram</a></li>
+        <li><a data-social="youtube" href="#">YouTube</a></li>
+      </ul>
+      <p class="small">© <span data-year></span> <span data-t="business.name"></span>. <span data-t="text.footer.rights"></span> <span data-t="text.footer.demo"></span></p>
+    </div>
+  </footer>
+
+  <noscript><p class="noscript">Sila aktifkan JavaScript untuk memaparkan kandungan laman ini. / Please enable JavaScript to display this page's content.</p></noscript>
+</body>
+</html>

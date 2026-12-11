@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ms-MY">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Teras Niaga Consulting — Perunding Perniagaan PKS di Kuala Lumpur</title>
+  <meta name="description" content="Perkhidmatan perakaunan, cukai, kesetiausahaan syarikat dan perundingan perniagaan untuk PKS di Lembah Klang.">
+  <meta name="theme-color" content="#12304a">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Teras Niaga Consulting — Perunding Perniagaan PKS di Kuala Lumpur">
+  <meta property="og:description" content="Perkhidmatan perakaunan, cukai, kesetiausahaan syarikat dan perundingan perniagaan untuk PKS di Lembah Klang.">
+  <meta property="og:image" content="images/hero-city.svg">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/wtm-base.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="config.js" defer></script>
+  <script src="js/wtm-core.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-t="text.skip">Langkau ke kandungan</a>
+
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <p class="topbar__item">
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm1 10.4 3.3 3.3-1.4 1.4L11 13.2V6h2v6.4Z"/></svg>
+        <span data-list="hours" data-limit="1"><template><span><span data-t="days"></span> · <span data-t="open" data-format="hours"></span></span></template></span>
+      </p>
+      <p class="topbar__item topbar__contact">
+        <a data-tel href="#"><span data-t="business.phone"></span></a>
+        <a data-mail href="#"><span data-t="business.email"></span></a>
+      </p>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="#main">
+        <span class="brand__mark" data-if="!business.logo" aria-hidden="true" data-t="business.logoText"></span>
+        <img class="brand__logo" data-if="business.logo" data-attr="src:business.logo;alt:business.name" src="data:," alt="" width="40" height="40">
+        <span class="brand__name" data-t="business.name"></span>
+      </a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-controls="site-nav" aria-expanded="false">
+        <span class="nav-toggle__bars" aria-hidden="true"></span>
+        <span class="visually-hidden" data-nav-label>Buka menu</span>
+      </button>
+      <nav class="nav" id="site-nav" aria-label="Utama / Main">
+        <ul role="list">
+          <li><a href="#about" data-t="text.nav.about"></a></li>
+          <li><a href="#services" data-t="text.nav.services"></a></li>
+          <li><a href="#strengths" data-t="text.nav.strengths"></a></li>
+          <li><a href="#projects" data-t="text.nav.projects"></a></li>
+          <li><a class="nav__cta" href="#contact" data-t="text.nav.contact"></a></li>
+        </ul>
+        <div class="lang" role="group" aria-label="Bahasa / Language">
+          <button type="button" data-lang-btn="ms" aria-pressed="true" lang="ms">BM</button>
+          <button type="button" data-lang-btn="en" aria-pressed="false" lang="en">EN</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow" data-t="text.hero.eyebrow"></p>
+          <h1 id="hero-title" data-t="text.hero.title"></h1>
+          <p class="hero__lead" data-t="text.hero.lead"></p>
+          <div class="hero__actions">
+            <a class="btn btn--accent" href="#" data-wa="consultMessage" data-t="text.hero.primary"></a>
+            <a class="btn btn--line" href="#services" data-t="text.hero.secondary"></a>
+          </div>
+        </div>
+        <div class="hero__visual">
+          <img src="images/hero-city.svg" width="1200" height="800" alt="" data-attr="alt:text.hero.eyebrow">
+          <aside class="facts" aria-labelledby="facts-title">
+            <h2 class="facts__title" id="facts-title" data-t="text.hero.factsTitle"></h2>
+            <dl class="facts__list" data-list="text.facts">
+              <template><div class="facts__item"><dt data-t="value"></dt><dd data-t="label"></dd></div></template>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container about__grid">
+        <div>
+          <p class="kicker" data-t="text.about.title"></p>
+          <h2 id="about-title" data-t="text.about.heading"></h2>
+        </div>
+        <div class="about__body">
+          <p data-t="text.about.body1"></p>
+          <p data-t="text.about.body2"></p>
+          <h3 data-t="text.about.valuesTitle"></h3>
+          <ul class="ticks" data-list="text.about.values">
+            <template><li data-t="_value"></li></template>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section__head">
+          <p class="kicker" data-t="text.services.title"></p>
+          <h2 id="services-title" data-t="text.services.heading"></h2>
+          <p data-t="text.services.intro"></p>
+        </div>
+        <ol class="service-list" role="list" data-list="services">
+          <template>
+            <li class="service">
+              <span class="service__code" data-t="code" aria-hidden="true"></span>
+              <div class="service__body">
+                <h3 data-t="name"></h3>
+                <p data-t="desc"></p>
+              </div>
+              <p class="service__price"><span data-t="$.pricePrefix"></span> <strong data-t="from" data-format="rm"></strong> <span data-t="unit"></span></p>
+            </li>
+          </template>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section strengths" id="strengths" aria-labelledby="strengths-title">
+      <div class="container">
+        <div class="section__head section__head--light">
+          <p class="kicker" data-t="text.strengths.title"></p>
+          <h2 id="strengths-title" data-t="text.strengths.heading"></h2>
+        </div>
+        <ul class="strength-grid" role="list" data-list="strengths">
+          <template>
+            <li class="strength">
+              <span class="strength__num" data-t="_index" aria-hidden="true"></span>
+              <h3 data-t="title"></h3>
+              <p data-t="desc"></p>
+            </li>
+          </template>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section__head">
+          <p class="kicker" data-t="text.projects.title"></p>
+          <h2 id="projects-title" data-t="text.projects.heading"></h2>
+          <p class="note" data-t="text.projects.note"></p>
+        </div>
+        <div class="project-grid" data-list="projects">
+          <template>
+            <article class="project">
+              <img data-attr="src:image;alt:alt" src="data:," alt="" width="1200" height="800" loading="lazy">
+              <div class="project__body">
+                <p class="project__sector" data-t="sector"></p>
+                <h3 data-t="title"></h3>
+                <p data-t="result"></p>
+              </div>
+            </article>
+          </template>
+        </div>
+      </div>
+    </section>
+
+    <section class="section testimonials" aria-labelledby="testimonials-title">
+      <div class="container">
+        <div class="section__head">
+          <p class="kicker" data-t="text.testimonials.title"></p>
+          <h2 id="testimonials-title" data-t="text.testimonials.heading"></h2>
+          <p class="badge-note" data-t="text.testimonials.note"></p>
+        </div>
+        <div class="quote-row" data-list="testimonials">
+          <template>
+            <figure class="quote">
+              <blockquote><p data-t="quote"></p></blockquote>
+              <figcaption><strong data-t="name"></strong> <span data-t="role"></span></figcaption>
+            </figure>
+          </template>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact__grid">
+        <div>
+          <p class="kicker" data-t="text.contact.title"></p>
+          <h2 id="contact-title" data-t="text.contact.heading"></h2>
+          <p class="contact__lead" data-t="text.contact.lead"></p>
+          <a class="btn btn--accent btn--wa" href="#" data-wa>
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Z"/></svg>
+            <span data-t="text.contact.whatsapp"></span>
+          </a>
+        </div>
+        <dl class="contact__details">
+          <div><dt data-t="text.contact.phone"></dt><dd><a data-tel href="#" data-t="business.phone"></a></dd></div>
+          <div><dt data-t="text.contact.email"></dt><dd><a data-mail href="#" data-t="business.email"></a></dd></div>
+          <div><dt data-t="text.contact.address"></dt><dd><span data-t="business.address"></span> <a data-if="business.mapUrl" data-attr="href:business.mapUrl" href="#" target="_blank" rel="noopener" data-t="text.contact.map"></a></dd></div>
+          <div>
+            <dt data-t="text.contact.hours"></dt>
+            <dd>
+              <ul class="hours" role="list" data-list="hours">
+                <template><li><span data-t="days"></span><span data-t="open" data-format="hours"></span></li></template>
+              </ul>
+            </dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <p class="footer__brand" data-t="business.name"></p>
+        <p data-t="business.tagline"></p>
+      </div>
+      <nav aria-labelledby="footer-quick">
+        <h2 class="footer__title" id="footer-quick" data-t="text.footer.quick"></h2>
+        <ul role="list">
+          <li><a href="#services" data-t="text.nav.services"></a></li>
+          <li><a href="#projects" data-t="text.nav.projects"></a></li>
+          <li><a href="#contact" data-t="text.nav.contact"></a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2 class="footer__title" data-t="text.footer.follow"></h2>
+        <ul class="social" role="list">
+          <li><a data-social="linkedin" href="#">LinkedIn</a></li>
+          <li><a data-social="facebook" href="#">Facebook</a></li>
+          <li><a data-social="instagram" href="#">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer__base">
+      <p>© <span data-year></span> <span data-t="business.legalName"></span>. <span data-t="text.footer.rights"></span></p>
+      <p data-t="text.footer.demo"></p>
+    </div>
+  </footer>
+
+  <noscript><p class="noscript">Sila aktifkan JavaScript untuk memaparkan kandungan laman ini. / Please enable JavaScript to display this page's content.</p></noscript>
+</body>
+</html>
